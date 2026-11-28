@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-gulfferich1553",
+  "source_url": "https://archive.org/details/Gulfferich1553ModelbuchMET",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Modelbuch new, aller Art, Nehens und Stickens",
+    "accessionNumber": "23.40(1-78)",
+    "objectDate": "1553",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 6 7/8 x 4 15/16 in. (17.5 x 12.5 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1923",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 77017,
+        "role": "Publisher",
+        "name": "Hermann Gülfferich",
+        "constituentULAN_URL": "(not assigned)",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q94792417",
+        "gender": ""
+      },
+      {
+        "constituentID": 92272,
+        "role": "Binder",
+        "name": "Riviere &amp; Son(s)",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": false
+  },
+  "overview": {
+    "catalogue_note": "white-line counted plates (n30 to n45) read with a local grid; black-line plates and scrollwork not read; reprints Egenolff's Modelbuch"
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Vendor: Bernard Quaritch, Ltd. (British)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/351266"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/351266"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 19b",
+      "source_url": "https://www.metmuseum.org/art/collection/search/351266"
+    }
+  ],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/metadata/Gulfferich1553ModelbuchMET",
+      "role": "Internet Archive item metadata",
+      "item_id": "Gulfferich1553ModelbuchMET"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/351266",
+      "role": "Museum object record",
+      "object_id": 351266
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/351266",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "gulfferich1553",
+    "title": "Modelbuch new aller art nehens und stickens",
+    "author": "",
+    "publisher": "Hermann Gülfferich",
+    "place": "Frankfurt am Main",
+    "country": "Germany",
+    "year": "1553",
+    "year_note": "first edition 1545 (BnF)",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "",
+    "record_url": "https://archive.org/details/Gulfferich1553ModelbuchMET",
+    "rights": "Public Domain",
+    "rights_source": "Met Open Access scans on archive.org (CC0)",
+    "images": "74",
+    "chart_plates": "",
+    "notes": "white-line counted plates (n30 to n45) read with a local grid; black-line plates and scrollwork not read; reprints Egenolff's Modelbuch",
+    "lat": "50.1109",
+    "lon": "8.6821",
+    "status": "partly digitised (27 charts)",
+    "first_edition": "1545",
+    "copied_from": "egenolff1535",
+    "copied_note": "Gülfferich reprints Egenolff's Frankfurt Modelbuch"
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "not_available_in_consulted_records"
+  }
+}
